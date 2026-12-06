@@ -4,7 +4,7 @@ Data Engineer<br> Currently learning about AI engineering and streaming architec
 ### Tech Stack & Tools
 - Data Engineering & Orchestration: Apache Airflow, dbt, Snowflake
 - Cloud Computing: AWS (glue, s3, lambda, eventbridge scheduler)
-- Languages & Frameworks: Python, SQL, Flask
+- Languages & Frameworks: Python, SQL, FastAPI
 - Data Science & AI: Inferencial statistics, predictive modeling and local LLMs (OLLAMA)
 
 ### Connect with me
